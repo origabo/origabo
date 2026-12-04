@@ -14,12 +14,12 @@ Experiencia docente: explico datos para que se puedan tomar decisiones.
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
 ## 📂 Proyecto destacado
-### Detección de fraude en transacciones bancarias (en preparación)
+### [Detección de fraude en transacciones bancarias](https://github.com/origabo/fraud-detection-pontia-bank)
 Trabajo final de máster en equipo, sobre más de 6 millones de transacciones.
 - Modelo relacional en MySQL y KPIs en SQL
 - Análisis exploratorio y calidad del dato en Python
+- Modelos de Machine Learning y Deep Learning
 - Dashboard en Power BI
-- Modelos de detección de fraude (scikit-learn)
 
 ## 📫 Contacto
 [LinkedIn](https://www.linkedin.com/in/origabo)
