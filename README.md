@@ -48,7 +48,7 @@ Trabajo final de máster en equipo, sobre más de 6 millones de transacciones.
 - Dashboard en Power BI
 - Modelos de detección de fraude (scikit-learn)
 
-🔗 [Ver proyecto Jupiter](https://github.com/origabo/origabo/tree/main/Proyecto%20final%20de%20M%C3%A1ster)
+🔗 [Ver proyecto Jupiter]()
 
 ---
 
